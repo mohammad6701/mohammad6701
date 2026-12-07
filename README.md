@@ -1,8 +1,8 @@
-## Hi there 👋
+## Hi There 👋
 
 🎓 **Computer Engineering Student** 
 
-<h4>Computer Engineering student at UBCO, I am passionate about silicon, hardware architecture, and low-level systems. My goal is to become a Computer Architect Designer or Front-end ASIC Designer. Currently building strong foundations in Software engineering and coding.<h4>
+<h4> Pursuing Computer Engineering at UBCO, I am passionate about silicon, hardware architecture, and low-level systems. My goal is to become a Computer Architect Designer or Front-end ASIC Designer. Currently building strong foundations in Software engineering and coding.<h4>
 
 
 <h4>🛠️ Tech Stack & Tools<h4>
